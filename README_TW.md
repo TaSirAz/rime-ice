@@ -10,7 +10,7 @@ Examples:
 - `neicun` can still produce **內存**
 - `jiyiti` can produce **記憶體**
 
-The OpenCC filter uses `s2tw.json`, so it only handles Taiwan Traditional
+The OpenCC filter uses `opencc/tw_ice.json`, so it only handles Taiwan Traditional
 character forms. Taiwan regional vocabulary is provided by
 `cn_dicts/tw_phrases.dict.yaml` as real Rime dictionary entries.
 
@@ -74,3 +74,26 @@ When upstream changes its import list or inline entries, update
 The static dictionary keeps all 810 original target terms. Pronunciations are
 automatically generated except for explicit overrides in the Python script;
 rare names and other polyphonic terms may need additional overrides.
+
+## Full/half width only changes punctuation
+
+`Shift+Space` (also `Ctrl+Shift+5` and `Ctrl+Shift+3`) switches between full-width
+and half-width punctuation. Letters, digits and spaces always stay half-width,
+because Rime's own `full_shape` option is never enabled or restored.
+
+## Characters, words and readings from McBopomofo
+
+- `cn_dicts/tw_chars.dict.yaml`: Big5 characters and Taiwan readings missing from 8105.
+- `cn_dicts/tw_words.dict.yaml`: Taiwan words and readings such as 健保, 垃圾 `le se`.
+- `opencc/tw_ice.json`: s2tw that keeps genuine Taiwan words, so 台灣 stays 台灣
+  and 煙斗 does not become 煙鬥.
+
+Regenerate them (Python 3, no extra packages) and redeploy:
+
+```powershell
+python .\tools\update_tw_dicts.py
+```
+
+Add your own words to `cn_dicts/tw_common.dict.yaml`; it is never regenerated.
+Sources: [McBopomofo](https://github.com/openvanilla/McBopomofo) (MIT) and
+[OpenCC](https://github.com/BYVoid/OpenCC) (Apache-2.0); licenses are in `others/licenses/`.

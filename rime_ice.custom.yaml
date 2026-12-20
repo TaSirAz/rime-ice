@@ -11,7 +11,9 @@ patch:
 
   # Convert character forms to Taiwan Traditional only.
   # Do NOT do phrase conversion such as 鼠標 -> 滑鼠.
-  "traditionalize/opencc_config": s2tw.json
+  # tw_ice.json is s2tw plus a list of words that are already correct in Taiwan,
+  # so 台灣 is not forced to 臺灣 and 煙斗 does not become 煙鬥.
+  "traditionalize/opencc_config": tw_ice.json
 
   # Same switches as upstream, without full_shape: it also widens letters and
   # digits. ascii_punct now acts as the full/half-width punctuation switch.

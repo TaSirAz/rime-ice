@@ -1,74 +1,21 @@
-# Rime Ice Taiwan customization
-
+# 雾凇拼音臺灣化
 patch:
-  # Use the extended dictionary while keeping the existing Rime Ice user DB
-  # so learned frequencies continue to live in rime_ice.userdb.
   "translator/dictionary": rime_ice_tw
-  "translator/user_dict": rime_ice
-
-  # Keep reverse-lookup pronunciation aligned with the extended dictionary.
+  "translator/user_dict": rime_ice  # 沿用原本的學習紀錄
   "radical_reverse_lookup/dictionary": rime_ice_tw
 
-  # Convert character forms to Taiwan Traditional only.
-  # Do NOT do phrase conversion such as 鼠標 -> 滑鼠.
-  # tw_ice.json is s2tw plus a list of words that are already correct in Taiwan,
-  # so 台灣 is not forced to 臺灣 and 煙斗 does not become 煙鬥.
-  "traditionalize/opencc_config": tw_ice.json
+  # 臺灣字形，取代第 8 個濾鏡 simplifier@traditionalize
+  "engine/filters/@8": lua_filter@*tw_form
 
-  # Same switches as upstream, without full_shape: it also widens letters and
-  # digits. ascii_punct now acts as the full/half-width punctuation switch.
-  # Traditional Chinese is on by default.
+  # 不放 full_shape：它會把英數也變全形。全形／半形標點改由 ascii_punct 切換
   switches:
-    - name: ascii_mode
-      states: [ 中, Ａ ]
-    - name: ascii_punct
-      states: [ 全形標點, 半形標點 ]
-    - name: traditionalization
-      states: [ 简, 繁 ]
-      reset: 1
-    - name: emoji
-      states: [ 💀, 😄 ]
-      reset: 1
-    - name: search_single_char
-      states: [ 正常, 單字 ]
-      abbrev: [ 詞, 單 ]
+    - { name: ascii_mode, states: [ 中, Ａ ] }
+    - { name: ascii_punct, states: [ 全形標點, 半形標點 ] }
+    - { name: traditionalization, states: [ 简, 繁 ], reset: 1 }
+    - { name: emoji, states: [ 💀, 😄 ], reset: 1 }
+    - { name: search_single_char, states: [ 正常, 單字 ], abbrev: [ 詞, 單 ] }
 
-  # Learn which form was chosen when one entry has several (發/髮, 乾/幹, 隻/只).
-  # Inserted right after simplifier@traditionalize.
-  "engine/filters/@before 9": lua_filter@*tw_form_memory
-
-  # Full-width punctuation, committed directly. (Rime reads half_shape whenever
-  # full_shape is off.) Space is not listed, so it stays half-width.
-  "punctuator/half_shape":
-    ',' : '，'
-    '.' : '。'
-    '<' : '《'
-    '>' : '》'
-    '/' : '／'
-    '?' : '？'
-    ';' : '；'
-    ':' : '：'
-    '''' : { pair: [ '‘', '’' ] }
-    '"' : { pair: [ '“', '”' ] }
-    '\' : '、'
-    '|' : '｜'
-    '`' : '·'
-    '~' : '～'
-    '!' : '！'
-    '@' : '＠'
-    '#' : '＃'
-    '%' : '％'
-    '$' : '＄'
-    '^' : '……'
-    '&' : '＆'
-    '*' : '＊'
-    '(' : '（'
-    ')' : '）'
-    '-' : '－'
-    '_' : '——'
-    '+' : '＋'
-    '=' : '＝'
-    '[' : '「'
-    ']' : '」'
-    '{' : '『'
-    '}' : '』'
+  # 與上游不同的全形標點
+  "punctuator/half_shape/+": {
+    '/': ／, '|': ｜, '~': ～, '@': ＠, '#': ＃, '%': ％, '$': ＄, '&': ＆, '*': ＊,
+    '-': －, '+': ＋, '=': ＝, '[': 「, ']': 」, '{': 『, '}': 』 }

@@ -1,105 +1,66 @@
-# Taiwan customization
+# 雾凇拼音臺灣版
 
-This branch adds Taiwan-preferred vocabulary to Rime Ice without replacing the
-original terms.
+在 Windows 的[小狼毫](https://rime.im/download/)上打臺灣用字、用詞，預設繁體、每頁 9 個候選。
 
-Examples:
+## 安裝到新電腦
 
-- `shubiao` can still produce **鼠標**
-- `huashu` can produce **滑鼠**
-- `neicun` can still produce **內存**
-- `jiyiti` can produce **記憶體**
+1. 安裝[小狼毫](https://rime.im/download/)（測試版本 0.17.4）和 [Git](https://git-scm.com/download/win)。
+2. 開 PowerShell，依序執行：
 
-The OpenCC filter uses `opencc/tw_ice.json`, so it only handles Taiwan Traditional
-character forms. Taiwan regional vocabulary is provided by
-`cn_dicts/tw_phrases.dict.yaml` as real Rime dictionary entries.
-
-## New Windows PC
-
-1. Install Weasel.
-2. Install Git for Windows.
-3. Install Plum:
-
-   ```bash
-   cd ~
-   git clone https://github.com/rime/plum.git plum
-   cd plum
+   ```powershell
+   git clone --depth 1 -b taiwan-phrases https://github.com/TaSirAz/rime-ice.git "$HOME\rime-ice"
    ```
 
-4. Install this fork:
-
-   ```bash
-   bash rime-install TaSirAz/rime-ice@taiwan-phrases
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File "$HOME\rime-ice\deploy.ps1"
    ```
 
-5. Run Weasel **重新部署**.
+3. 看到 `Done.` 就完成了。按 `Win+空格` 切到小狼毫，輸入 `jianbao`，第一個應該是「健保」。
 
-The installed defaults use 9 candidates per page and start in Traditional
-Chinese mode.
-
-## Update Taiwan vocabulary
-
-Install Python, then run from the repository root in PowerShell:
+## 更新
 
 ```powershell
-py -m pip install pypinyin==0.55.0
+git -C "$HOME\rime-ice" pull
 ```
 
 ```powershell
-.\tools\update_tw_phrases.ps1
+powershell -ExecutionPolicy Bypass -File "$HOME\rime-ice\deploy.ps1"
 ```
 
-The script downloads OpenCC's `TWPhrases.txt`, keeps every unique target-side
-Taiwan term, assigns explicit pinyin (with Taiwan pronunciation overrides), and regenerates `cn_dicts/tw_phrases.dict.yaml`.
+腳本只覆蓋有變動的檔案，舊檔移到 `%APPDATA%\Rime\backup-日期`。
+已學會的詞（`*.userdb`）、選過的字形和 `custom_phrase.txt` 都不會動。
 
-Source: OpenCC `TWPhrases.txt` (Apache-2.0).
+## 和上游不同的地方
 
-## Repair an installation of the earlier branch
+| 功能 | 說明 | 檔案 |
+|---|---|---|
+| 全形／半形 | `Shift+空格` 只切換標點，英數和空格固定半形 | `default.custom.yaml`、`rime_ice.custom.yaml` |
+| 臺灣字形 | 用小狼毫內建的 OpenCC 轉換，已是繁體的詞不再轉 | `lua/tw_form.lua` |
+| 記住字形 | 選過「髮」「很讚」，下次就排第一 | `lua/tw_form.lua` |
+| 長句選字 | 輸入三個字以上時，第一頁從第 6 個起放 3 個單字 | `lua/tw_form.lua` |
+| 臺灣詞庫 | 臺灣詞與讀音，例如「健保」、垃圾 `le se` | `cn_dicts/tw_*.dict.yaml` |
 
-Run `bash rime-install TaSirAz/rime-ice@taiwan-phrases` from your Plum directory,
-then run Weasel **重新部署**. The recipe reinstalls `rime_ice.custom.yaml`,
-including `translator/dictionary: rime_ice_tw`; no manual patch is needed.
-If a stale compiled table persists, exit Weasel, remove only
-`build/rime_ice_tw.table.bin`, `build/rime_ice_tw.prism.bin`, and
-`build/rime_ice_tw.reverse.bin` from the user folder, then redeploy.
-Keep the user dictionaries intact.
+## 自己調整
 
-The extended root imports each upstream table directly because Rime does not
-recursively import the tables listed inside an imported dictionary. The
-Taiwan entries carry explicit codes so Traditional characters and mixed
-Latin/Chinese entries do not depend on Simplified single-character lookup.
-When upstream changes its import list or inline entries, update
-`rime_ice_tw.dict.yaml` to match, retaining the Taiwan table.
+- **加詞：** 寫進 `cn_dicts/tw_common.dict.yaml`，格式是「詞、拼音、權重」，中間用 Tab 隔開。
+- **改預設字形：** 改 `lua/tw_form.lua` 開頭的對照表。
+- **清掉記住的字形：** 刪除 `%APPDATA%\Rime\tw_form_memory.txt`。
 
-The static dictionary keeps all 810 original target terms. Pronunciations are
-automatically generated except for explicit overrides in the Python script;
-rare names and other polyphonic terms may need additional overrides.
+改完再執行一次 `deploy.ps1`。
 
-## Full/half width only changes punctuation
+## 把學過的詞帶到另一臺電腦
 
-`Shift+Space` (also `Ctrl+Shift+5` and `Ctrl+Shift+3`) switches between full-width
-and half-width punctuation. Letters, digits and spaces always stay half-width,
-because Rime's own `full_shape` option is never enabled or restored.
+兩臺的 `%APPDATA%\Rime\installation.yaml` 都加一行 `sync_dir`，指向同一個私人雲端資料夾：
 
-## Learning the chosen form
-
-Rime's user dictionary only stores the entry before conversion (发), so it cannot
-learn that 髮 was chosen instead of 發. `lua/tw_form_memory.lua` remembers the form
-in `tw_form_memory.txt` in the Rime user folder; delete that file to reset it.
-
-## Characters, words and readings from McBopomofo
-
-- `cn_dicts/tw_chars.dict.yaml`: Big5 characters and Taiwan readings missing from 8105.
-- `cn_dicts/tw_words.dict.yaml`: Taiwan words and readings such as 健保, 垃圾 `le se`.
-- `opencc/tw_ice.json`: s2tw that keeps genuine Taiwan words, so 台灣 stays 台灣
-  and 煙斗 does not become 煙鬥.
-
-Regenerate them (Python 3, no extra packages) and redeploy:
-
-```powershell
-python .\tools\update_tw_dicts.py
+```yaml
+sync_dir: 'D:\MyCloud\RimeSync'
 ```
 
-Add your own words to `cn_dicts/tw_common.dict.yaml`; it is never regenerated.
-Sources: [McBopomofo](https://github.com/openvanilla/McBopomofo) (MIT) and
-[OpenCC](https://github.com/BYVoid/OpenCC) (Apache-2.0); licenses are in `others/licenses/`.
+然後在小狼毫選單執行「用戶資料同步」，先在舊電腦做，雲端傳完再到新電腦做。
+選過的字形不在同步範圍內，要帶過去請複製 `tw_form_memory.txt`。
+同步資料包含你打過的詞，不要放進公開的地方。
+
+## 資料來源
+
+- `tw_words`：[小麥注音](https://github.com/openvanilla/McBopomofo)（MIT，見 `others/licenses/McBopomofo.txt`）
+- `tw_phrases`：[OpenCC](https://github.com/BYVoid/OpenCC)（Apache-2.0），可用 `tools/update_tw_phrases.ps1` 重新產生，需先 `py -m pip install pypinyin==0.55.0`

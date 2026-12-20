@@ -13,8 +13,8 @@ import_tables:
   - cn_dicts/others   # 一些杂项
   - cn_dicts/tw_phrases # Taiwan terms with explicit pronunciation
   - cn_dicts/tw_common  # Manually maintained Taiwan daily/campus/EE vocabulary
-  - cn_dicts/tw_chars   # Big5 characters and Taiwan readings missing from 8105
-  - cn_dicts/tw_words   # Taiwan words from McBopomofo
+  - cn_dicts/tw_words   # 臺灣詞與讀音（小麥注音）
+  - cn_dicts/41448      # 大字表，補齊罕用字
 
   # 建议把扩展词库放到下面，有重复词条时，最上面的权重生效
   # - mydict1           # 挂载配置目录下的 mydict1.dict.yaml 词库文件

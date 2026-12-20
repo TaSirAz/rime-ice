@@ -24,6 +24,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TONES = "ˊˇˋ˙"
 # Forms OpenCC prefers -> forms Taiwan text normally uses; both stay selectable.
 PREFERRED = {"溼": "濕", "祕": "秘", "蝨": "虱"}
+# Default form of characters whose OpenCC default is rarely what Taiwan text means.
+# Words that need the other form (贊成, 鍾愛, 抽籤) are kept as phrases.
+DEFAULTS = {"赞": "讚", "钟": "鐘", "签": "簽", "雇": "雇", "岩": "岩", "霉": "霉"}
 # Common but non-standard spellings that must not outrank the standard word.
 WEIGHTS = {"部份": 100000}
 
@@ -86,6 +89,30 @@ class Converter:
     def forms(self, char):
         """All candidates Rime offers for a single character."""
         return [v for c in self.chars.get(char, [char]) for v in self.variants.get(c, [c])]
+
+
+def correct_phrases(chars, phrases, variants, vocabulary):
+    """Apply DEFAULTS and offer the Taiwan spelling of words OpenCC spells differently."""
+    before = Converter({k: list(v) for k, v in chars.items()}, dict(phrases), variants)
+    for char, form in DEFAULTS.items():
+        chars[char] = [form] + [x for x in chars[char] if x != form]
+    after = Converter(chars, dict(phrases), variants)
+    ambiguous = {c for c in chars if len(after.forms(c)) > 1}
+    same = str.maketrans({k: v for pair in PREFERRED.items() for k, v in [pair]} | {"汙": "污", "脣": "唇"})
+    for name in ("base", "ext", "tencent", "others"):
+        for word, _ in rime_entries(name):
+            if not 1 < len(word) < 6 or not ambiguous.intersection(word):
+                continue
+            old, new = before(word), after(word)
+            if new != old and old in vocabulary and new not in vocabulary:
+                phrases[word] = [old]
+            elif new not in vocabulary:
+                options = ("".join(x) for x in itertools.product(*(after.forms(c) for c in word)))
+                found = [x for x in options if x in vocabulary and x.translate(same) != new.translate(same)]
+                if found:
+                    # 台 is the usual form; other spellings are offered second.
+                    first = [x for x in found if x.replace("台", "臺") == new]
+                    phrases[word] = list(dict.fromkeys([*first, new, *found]))
 
 
 def write(path, text):
@@ -157,6 +184,7 @@ def main():
     for old, new in PREFERRED.items():
         variants[old] = [new, old]
 
+    correct_phrases(st_chars, st_phrases, variants, vocabulary)
     plain = Converter(st_chars, st_phrases, variants)
     # Never let conversion hide a Big5 character completely; offer it last.
     for char in dict.fromkeys(c for c, _ in big5):

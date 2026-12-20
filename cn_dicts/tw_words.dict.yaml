@@ -2019,7 +2019,6 @@ columns: [text, code, weight]
 茶櫃	cha gui	300
 茶行	cha hang	2700
 差號	cha hao	100
-查號台	cha hao tai	2400
 茶褐	cha he	1800
 察核	cha he	900
 茶壺山	cha hu shan	300
@@ -2184,7 +2183,6 @@ columns: [text, code, weight]
 唱獨角戲	chang du jue xi	100
 長短調	chang duan diao	300
 唱對	chang dui	100
-唱對台戲	chang dui tai xi	100
 唱反	chang fan	4500
 唱高	chang gao	1800
 唱高和寡	chang gao he gua	100
@@ -2888,7 +2886,6 @@ columns: [text, code, weight]
 出賣給	chu mai gei	300
 除毛	chu mao	900
 除毛膏	chu mao gao	300
-觸霉頭	chu mei tou	900
 觸媒轉化器	chu mei zhuan hua qi	600
 觸面崩心	chu mian beng xin	100
 怵目驚心	chu mu jing xin	4800
@@ -3266,7 +3263,6 @@ columns: [text, code, weight]
 搓圓仔	cuo yuan zai	1200
 搓圓仔湯	cuo yuan zi tang	1200
 大愛電視台	da ai dian shi tai	100
-大愛台	da ai tai	1800
 大敗塗地	da bai tu di	100
 大白鴨	da bai ya	300
 大搬風	da ban feng	1800
@@ -3331,7 +3327,6 @@ columns: [text, code, weight]
 大度山	da du shan	300
 大肚溪口	da du xi kou	2100
 打對	da dui	4500
-打對台	da dui tai	2700
 大法官會議	da fa guan hui yi	13200
 大法官解釋	da fa guan jie shi	4500
 大法官解釋令	da fa guan jie shi ling	900
@@ -3969,7 +3964,6 @@ columns: [text, code, weight]
 登山車	deng shan che	900
 登山社	deng shan she	2700
 鄧蒔陽	deng shi yang	300
-燈台	deng tai	600
 等下再來	deng xia zai lai	100
 等閑	deng xian	100
 燈心	deng xin	100
@@ -4193,7 +4187,6 @@ columns: [text, code, weight]
 電視機座	dian shi ji zuo	300
 電視台	dian shi tai	151800
 點算	dian suan	1200
-電台	dian tai	118200
 點湯	dian tang	100
 電湯匙	dian tang chi	600
 電玩軟體	dian wan ruan ti	2400
@@ -4335,7 +4328,6 @@ columns: [text, code, weight]
 釣魚客	diao yu ke	600
 釣魚樂	diao yu le	900
 釣魚台	diao yu tai	36000
-釣魚台列島	diao yu tai lie dao	100
 雕章繢句	diao zhang hui ju	100
 掉著	diao zhao	100
 掉著	diao zhe	100
@@ -4513,6 +4505,7 @@ columns: [text, code, weight]
 冬片	dong pian	100
 動起	dong qi	12000
 動槍	dong qiang	600
+動人心弦	dong ren xin xian	300
 洞如指掌	dong ru zhi zhang	100
 東森新聞台	dong sen xin wen tai	300
 東森幼幼	dong sen you you	300
@@ -4750,7 +4743,6 @@ columns: [text, code, weight]
 短統	duan tong	100
 短統鞋	duan tong xie	100
 短統靴	duan tong xue	100
-斷頭台	duan tou tai	1200
 端下	duan xia	300
 斷弦	duan xian	600
 短效性	duan xiao xing	300
@@ -4790,8 +4782,6 @@ columns: [text, code, weight]
 堆入	dui ru	300
 對山	dui shan	2100
 對時	dui shi	8100
-對台	dui tai	169500
-對台戲	dui tai xi	300
 對談	dui tan	24000
 對外開放港口	dui wai kai fang gang kou	100
 堆下	dui xia	600
@@ -5147,7 +5137,6 @@ columns: [text, code, weight]
 罰起來	fa qi lai	100
 罰去	fa qu	100
 發人	fa ren	15600
-發射台	fa she tai	3600
 發矢	fa shi	100
 發收	fa shou	900
 法數	fa shu	600
@@ -5417,9 +5406,7 @@ columns: [text, code, weight]
 放水流	fang shui liu	100
 坊肆	fang si	100
 放送到	fang song dao	600
-訪台	fang tai	21300
 防颱	fang tai	6900
-訪台之旅	fang tai zhi lv	100
 舫艇	fang ting	100
 防微慮萌	fang wei lv meng	100
 防衛線	fang wei xian	1200
@@ -5777,7 +5764,6 @@ columns: [text, code, weight]
 奉守	feng shou	300
 封授	feng shou	100
 封樹	feng shu	100
-豐台	feng tai	300
 風颱	feng tai	300
 豐田國中	feng tian guo zhong	100
 豐田章一郎	feng tian zhang yi lang	600
@@ -6040,7 +6026,6 @@ columns: [text, code, weight]
 赴試	fu shi	300
 伏屍	fu shi	100
 服式	fu shi	100
-富士電視台	fu shi dian shi tai	3600
 伏屍遍野	fu shi pian ye	10
 附勢趨權	fu shi qu quan	100
 富士五湖	fu shi wu hu	300
@@ -6393,7 +6378,6 @@ columns: [text, code, weight]
 敢洗	gan xi	100
 幹細胞銀行	gan xi bao yin hang	100
 敢下	gan xia	100
-趕下台	gan xia tai	100
 乾癬	gan xian	6900
 敢嫌	gan xian	100
 敢現	gan xian	100
@@ -7188,7 +7172,6 @@ columns: [text, code, weight]
 鼓棒	gu bang	300
 孤標峻節	gu biao jun jie	100
 穀場	gu chang	2400
-雇車	gu che	300
 孤臣	gu chen	1200
 估成	gu cheng	300
 鼓成	gu cheng	300
@@ -7262,13 +7245,14 @@ columns: [text, code, weight]
 穀皮	gu pi	300
 股票跌太多	gu piao die tai duo	100
 僱聘	gu pin	100
+雇聘	gu pin	100
 僱聘	gu ping	100
+雇聘	gu ping	100
 古器物學	gu qi wu xue	1200
 骨腔	gu qiang	100
 鼓篋	gu qie	100
 姑且為之	gu qie wei zhi	100
 故親	gu qin	100
-雇請	gu qing	900
 顧曲	gu qu	100
 僱人	gu ren	1800
 顧人怨	gu ren yuan	3000
@@ -7313,6 +7297,7 @@ columns: [text, code, weight]
 固魚	gu yu	2700
 固於	gu yu	900
 顧玉玲	gu yu ling	900
+雇員	gu yuan	7200
 顧員	gu yuan	600
 股員	gu yuan	300
 故院長	gu yuan zhang	1200
@@ -7494,7 +7479,6 @@ columns: [text, code, weight]
 官田區	guan tian qu	300
 冠廷	guan ting	600
 關亡	guan wang	100
-觀望台	guan wang tai	100
 觀霧	guan wu	4500
 關務署	guan wu shu	900
 矜惜	guan xi	100
@@ -7543,7 +7527,6 @@ columns: [text, code, weight]
 光寶科技	guang bao ke ji	100
 光表	guang biao	300
 廣播電視學系	guang bo dian shi xue xi	600
-廣播電台	guang bo dian tai	19200
 廣播歌仔戲	guang bo ge zi xi	100
 光采	guang cai	6900
 光採	guang cai	600
@@ -7729,7 +7712,6 @@ columns: [text, code, weight]
 國際企業糸	guo ji qi ye mi	300
 國際青年商會	guo ji qing nian shang hui	300
 國際商業銀行	guo ji shang ye yin hang	600
-國際舞台	guo ji wu tai	9600
 國家歌劇	guo jia ge ju	300
 國家公園法	guo jia gong yuan fa	4800
 國家文藝獎	guo jia wen yi jiang	3000
@@ -7794,6 +7776,7 @@ columns: [text, code, weight]
 過起	guo qi	300
 過切	guo qie	300
 國慶鳥	guo qing niao	1200
+國情咨文	guo qing zi wen	3300
 過去完成	guo qu wan cheng	300
 過柔	guo rou	100
 過入	guo ru	2400
@@ -7804,7 +7787,6 @@ columns: [text, code, weight]
 鍋燒烏龍麵	guo shao wu long mian	300
 鍋燒意麵	guo shao yi mian	1500
 裹尸馬革	guo shi ma ge	100
-鍋台	guo tai	600
 郭泰源	guo tai yuan	900
 國特	guo te	6000
 國體大	guo ti da	100
@@ -8673,7 +8655,6 @@ columns: [text, code, weight]
 厚賜	hou si	100
 後送	hou song	6300
 猴猻	hou sun	100
-後台	hou tai	19800
 後台老板	hou tai lao ban	100
 後膛	hou tang	100
 後塘國小	hou tang guo xiao	100
@@ -8970,7 +8951,6 @@ columns: [text, code, weight]
 花枝招颭	hua zhi zhao zhan	100
 華中橋	hua zhong qiao	1800
 華燭	hua zhu	100
-化妝台	hua zhuang tai	900
 化子	hua zi	3600
 劃足	hua zu	100
 花嘴花舌	hua zui hua she	100
@@ -9082,7 +9062,6 @@ columns: [text, code, weight]
 換收	huan shou	300
 換速	huan su	1500
 換宿	huan su	300
-換台	huan tai	1500
 換填	huan tian	100
 換田	huan tian	100
 換停	huan ting	100
@@ -9742,7 +9721,6 @@ columns: [text, code, weight]
 計算為	ji suan wei	300
 計算紙	ji suan zhi	900
 積穗國中	ji sui guo zhong	100
-幾台	ji tai	11400
 幾胎	ji tai	100
 積碳	ji tan	300
 積體	ji ti	7800
@@ -10430,7 +10408,6 @@ columns: [text, code, weight]
 薑絲炒大腸	jiang si chao da chang	100
 薑絲炒絲瓜	jiang si chao si gua	100
 蔣宋美齡	jiang song mei ling	900
-講台	jiang tai	18300
 江泰權	jiang tai quan	1800
 江田島平八	jiang tian dao ping ba	100
 將王	jiang wang	2700
@@ -11023,7 +11000,6 @@ columns: [text, code, weight]
 驚弓	jing gong	2400
 精工錶	jing gong biao	100
 精工細琢	jing gong xi zhuo	300
-景觀台	jing guan tai	600
 警廣	jing guang	3600
 經國先生	jing guo xian sheng	2100
 精覈	jing he	100
@@ -11099,7 +11075,6 @@ columns: [text, code, weight]
 淨水場	jing shui chang	3600
 靜思堂	jing si tang	100
 警所	jing suo	3300
-鏡台	jing tai	1200
 驚嘆	jing tan	16500
 驚嘆不已	jing tan bu yi	600
 驚嘆號	jing tan hao	1800
@@ -12324,7 +12299,6 @@ columns: [text, code, weight]
 拉有	la you	900
 臘質	la zhi	300
 臘紙	la zhi	100
-蠟燭台	la zhu tai	600
 賴碧霞	lai bi xia	3900
 來賓致詞	lai bin zhi ci	100
 萊爾富	lai er fu	300
@@ -12352,7 +12326,6 @@ columns: [text, code, weight]
 來試	lai shi	24900
 來事之師	lai shi zhi shi	100
 來台	lai tai	288000
-來台訪問	lai tai fang wen	11100
 來體	lai ti	10500
 來往關係	lai wang guan xi	100
 來下	lai xia	6900
@@ -12914,8 +12887,6 @@ columns: [text, code, weight]
 鍊鎖	lian suo	100
 鏈鎖	lian suo	100
 連鎖律	lian suo lv	100
-蓮台	lian tai	2400
-連台好戲	lian tai hao xi	100
 連套	lian tao	100
 鏈套	lian tao	100
 鍊條	lian tiao	1200
@@ -13008,8 +12979,6 @@ columns: [text, code, weight]
 良士	liang shi	900
 糧食局長	liang shi ju zhang	1200
 梁肅戎	liang su rong	12000
-兩台	liang tai	18000
-涼台	liang tai	900
 兩梯	liang ti	900
 兩筒	liang tong	100
 晾完	liang wan	100
@@ -13274,7 +13243,6 @@ columns: [text, code, weight]
 令人讚嘆不已	ling ren zan tan bu yi	100
 令甥	ling sheng	100
 領事裁判	ling shi cai pan	100
-靈台	ling tai	2100
 靈壇	ling tan	100
 另聽	ling ting	100
 另通	ling tong	100
@@ -13491,6 +13459,7 @@ columns: [text, code, weight]
 龍潭農工	long tan nong gong	100
 衖堂	long tang	100
 隆田	long tian	100
+龍岩	long yan	300
 龍銀	long yin	300
 龍淵虎穴	long yuan hu xue	100
 龍元路	long yuan lu	300
@@ -13514,9 +13483,7 @@ columns: [text, code, weight]
 簍筐	lou kuang	100
 漏排	lou pai	100
 漏杓	lou shao	100
-樓台	lou tai	3900
-樓台亭閣	lou tai ting ge	300
-樓梯平台	lou ti ping tai	100
+樓臺近水	lou tai jin shui	100
 露尾藏頭	lou wei cang tou	10
 漏屋	lou wu	300
 漏誤	lou wu	100
@@ -13599,7 +13566,6 @@ columns: [text, code, weight]
 鹵水	lu shui	100
 籚筍	lu sun	100
 蘆筍湯	lu sun tang	300
-爐台	lu tai	3600
 露臺	lu tai	100
 爐炭	lu tan	100
 露天咖啡座	lu tian ka fei zuo	1200
@@ -14190,7 +14156,6 @@ columns: [text, code, weight]
 梅酒	mei jiu	2100
 沒就	mei jiu	300
 每客	mei ke	300
-霉爛	mei lan	1500
 美勞	mei lao	5400
 美麗島事件	mei li dao shi jian	5700
 美麗島系	mei li dao xi	2400
@@ -14224,7 +14189,6 @@ columns: [text, code, weight]
 美濃紙傘	mei nong zhi san	100
 沒排	mei pai	300
 每坪	mei ping	2100
-霉氣	mei qi	900
 每七天	mei qi tian	600
 沒牽	mei qian	300
 沒歉	mei qian	100
@@ -14298,7 +14262,6 @@ columns: [text, code, weight]
 昧於	mei yu	1500
 梅雨鋒面	mei yu feng mian	100
 美語課	mei yu ke	600
-霉運	mei yun	1200
 楣運	mei yun	100
 每在	mei zai	600
 沒怎麼	mei ze me	400
@@ -14564,7 +14527,6 @@ columns: [text, code, weight]
 廟神	miao shen	100
 邈視	miao shi	100
 妙思	miao si	100
-廟台	miao tai	100
 描塗	miao tu	300
 苗土	miao tu	100
 渺無	miao wu	900
@@ -16071,7 +16033,6 @@ columns: [text, code, weight]
 評等	ping deng	13200
 平地風波	ping di feng po	10
 平地風濤	ping di feng tao	100
-平地樓台	ping di lou tai	100
 平低盤	ping di pan	600
 屏東地方法院	ping dong di fang fa yuan	100
 屏東科技大學	ping dong ke ji da xue	2100
@@ -16134,7 +16095,6 @@ columns: [text, code, weight]
 憑甚麼	ping shen mo	600
 聘書	ping shu	1500
 萍水相值	ping shui xiang zhi	100
-平臺式掃描器	ping tai shi sao miao qi	100
 平峒	ping tong	100
 平王	ping wang	3300
 瓶餵母奶	ping wei mu nai	300
@@ -16573,7 +16533,6 @@ columns: [text, code, weight]
 綺想	qi xiang	300
 跂想	qi xiang	100
 氣相層析	qi xiang ceng xi	100
-氣象台	qi xiang tai	900
 起肖	qi xiao	1200
 七笑拳	qi xiao quan	600
 欺心	qi xin	300
@@ -16734,7 +16693,6 @@ columns: [text, code, weight]
 千思百計	qian si bai ji	100
 茜素	qian su	100
 遣隋使	qian sui shi	100
-遷台	qian tai	1800
 簽條	qian tiao	600
 牽拖	qian tuo	3000
 簽妥	qian tuo	100
@@ -16869,7 +16827,6 @@ columns: [text, code, weight]
 橋賽	qiao sai	100
 巧舌花脣	qiao she hua chun	100
 僑聲戲院	qiao sheng xi yuan	100
-橋台	qiao tai	1200
 僑泰高中	qiao tai gao zhong	100
 僑泰中學	qiao tai zhong xue	100
 橋頭火車站	qiao tou huo che zhan	100
@@ -17268,7 +17225,6 @@ columns: [text, code, weight]
 銓衡	quan heng	100
 圈環	quan huan	300
 勸回	quan hui	100
-拳擊台	quan ji tai	100
 勸戒	quan jie	600
 踡跼	quan ju	100
 勸捐	quan juan	100
@@ -17816,7 +17772,7 @@ columns: [text, code, weight]
 三稜鏡	san leng jing	300
 三立八點檔	san li ba dian dang	300
 三立電視台	san li dian shi tai	1200
-三立都會台	san li du hui tai	900
+三立都會台	san li du hui tai	300
 三立台灣台	san li tai wan tai	100
 三立新聞台	san li xin wen tai	100
 三零六	san ling liu	300
@@ -18363,7 +18319,6 @@ columns: [text, code, weight]
 蛇身	she shen	1200
 舍生取誼	she sheng qu yi	100
 社鼠	she shu	100
-設台	she tai	3300
 舍我其誰	she wo qi shei	600
 捨下	she xia	100
 設陷	she xian	300
@@ -18572,7 +18527,6 @@ columns: [text, code, weight]
 升火	sheng huo	2700
 聖火隊	sheng huo dui	4200
 生活科	sheng huo ke	2400
-聖火台	sheng huo tai	300
 生活型態	sheng huo xing tai	5100
 生活營	sheng huo ying	1200
 生活周報	sheng huo zhou bao	600
@@ -19010,7 +18964,6 @@ columns: [text, code, weight]
 十四張站	shi si zhang zhan	100
 世俗炎涼	shi su yan liang	100
 蝕損	shi sun	100
-世台會	shi tai hui	3600
 獅潭	shi tan	2700
 石壇	shi tan	100
 史坦威	shi tan wei	300
@@ -19163,7 +19116,6 @@ columns: [text, code, weight]
 收塵	shou chen	100
 手持型	shou chi xing	600
 受詞	shou ci	1500
-首次來台	shou ci lai tai	900
 守此失彼	shou ci shi bi	100
 收存著	shou cun zhe	100
 受錯	shou cuo	300
@@ -19177,7 +19129,6 @@ columns: [text, code, weight]
 瘦點	shou dian	600
 首調	shou diao	300
 手訂	shou ding	300
-首度來台	shou du lai tai	4200
 守隊	shou dui	4800
 首隊	shou dui	100
 守份	shou fen	600
@@ -19190,7 +19141,6 @@ columns: [text, code, weight]
 壽糕	shou gao	100
 手垢	shou gou	300
 受僱人	shou gu ren	900
-受僱於	shou gu yu	1800
 收管人	shou guan ren	100
 守恆律	shou heng lv	600
 收賄	shou hui	4800
@@ -19273,7 +19223,6 @@ columns: [text, code, weight]
 壽儀	shou yi	100
 收蟻	shou yi	100
 首邑	shou yi	100
-收銀台	shou yin tai	900
 首應	shou ying	600
 受有	shou you	4200
 收有	shou you	3600
@@ -19671,7 +19620,6 @@ columns: [text, code, weight]
 四鍋	si guo	100
 四國地方	si guo di fang	100
 賜函	si han	100
-四號台	si hao tai	100
 肆橫	si hong	100
 伺候	si hou	4400
 四湖	si hu	300
@@ -19819,7 +19767,6 @@ columns: [text, code, weight]
 宋江陣	song jiang zhen	1200
 松膠	song jiao	100
 送經	song jing	300
-誦經台	song jing tai	100
 送舊	song jiu	1500
 竦懼	song ju	100
 聳懼	song ju	100
@@ -20108,41 +20055,30 @@ columns: [text, code, weight]
 台北新公園	tai bei xin gong yuan	300
 臺北醫學院	tai bei yi xue yuan	100
 台北州	tai bei zhou	2100
-台幣	tai bi	266700
 台玻	tai bo	3000
 台菜	tai cai	1200
 台彩	tai cai	100
 台茶十八號	tai cha shi ba hao	2100
 台場	tai chang	100
-台車	tai che	10200
 台尺	tai chi	3600
-台詞	tai ci	17700
 台達	tai da	3300
 臺大	tai da	100
-台達電	tai da dian	2400
 台大醫學院	tai da yi xue yuan	2700
 台大醫院站	tai da yi yuan zhan	300
 台電	tai dian	163200
 台電隊	tai dian dui	5100
-台電公司	tai dian gong si	7500
 台東	tai dong	179100
 台東高商	tai dong gao shang	300
 台東高中	tai dong gao zhong	300
 台東籍	tai dong ji	600
 台東女中	tai dong nv zhong	100
-台東區	tai dong qu	1200
-台東人	tai dong ren	1500
 台東市	tai dong shi	9000
 台東師範	tai dong shi fan	300
 台東縣	tai dong xian	45000
 台東縣民	tai dong xian min	600
-台獨	tai du	61200
-台獨運動	tai du yun dong	1800
 台肥	tai fei	6600
 台鳳	tai feng	6000
 台風	tai feng	4200
-台鳳公司	tai feng gong si	300
-台風穩健	tai feng wen jian	100
 台鋼	tai gang	600
 台鋼科大	tai gang ke da	100
 台鋼科技大學	tai gang ke ji da xue	100
@@ -20156,29 +20092,20 @@ columns: [text, code, weight]
 泰國捲	tai guo juan	100
 泰國蝦	tai guo xia	100
 台航	tai hang	900
-台後	tai hou	16200
 汰換率	tai huan lv	1200
 台積	tai ji	32100
-台駕	tai jia	100
-台鑒	tai jian	100
-台階	tai jie	15300
 台斤	tai jin	8400
 台金	tai jin	2400
-台經院	tai jing yuan	12900
 台九道	tai jiu dao	300
 台九省道	tai jiu sheng dao	300
-台九線	tai jiu xian	2400
 台開案	tai kai an	300
 台科	tai ke	4500
 臺科	tai ke	100
 臺科大	tai ke da	100
 太空乘具	tai kong cheng ju	100
 太空醫學	tai kong yi xue	100
-台拉維夫	tai la wei fu	600
 苔類	tai lei	100
-台聯	tai lian	79200
 抬臉	tai lian	100
-台聯黨	tai lian dang	6300
 台鈴	tai ling	100
 泰陵	tai ling	100
 台鈴機車	tai ling ji che	100
@@ -20210,8 +20137,6 @@ columns: [text, code, weight]
 太平洋鮭	tai ping yang gui	14700
 太平洋聯盟	tai ping yang lian meng	600
 台汽	tai qi	9900
-台啟	tai qi	600
-台前台後	tai qian tai hou	100
 台清交	tai qing jiao	2100
 臺清交	tai qing jiao	100
 台清交成	tai qing jiao cheng	900
@@ -20222,7 +20147,6 @@ columns: [text, code, weight]
 汰去	tai qu	100
 泰去否來	tai qu pi lai	100
 跆拳	tai quan	9300
-台三線	tai san xian	3600
 汰沙	tai sha	100
 泰山收費站	tai shan shou fei zhan	100
 太山壓卵	tai shan ya luan	100
@@ -20234,12 +20158,9 @@ columns: [text, code, weight]
 太溼	tai shi	600
 臺師	tai shi	100
 台師大	tai shi da	1800
-台視公司	tai shi gong si	100
 台十六線	tai shi liu xian	300
-台十七線	tai shi qi xian	300
 台式肉粽	tai shi rou zong	100
 台十五線	tai shi wu xian	300
-台十一線	tai shi yi xian	600
 泰順	tai shun	900
 台塑	tai su	94800
 台糖	tai tang	55200
@@ -20251,40 +20172,23 @@ columns: [text, code, weight]
 胎土	tai tu	600
 台灣	tai wan	2000000
 太彎	tai wan	100
-台灣大哥大	tai wan da ge da	4200
 台灣大聯盟	tai wan da lian meng	3300
 台灣大學	tai wan da xue	31200
-台灣島	tai wan dao	13800
-台灣地區	tai wan di qu	44400
-台灣電力	tai wan dian li	3000
 台灣電力公司	tai wan dian li gong si	1500
-台灣電視	tai wan dian shi	3000
 台灣電視公司	tai wan dian shi gong si	100
-台灣獨立	tai wan du li	6900
 台灣肥料	tai wan fei liao	300
 台灣肥料公司	tai wan fei liao gong si	100
 台灣高等法院	tai wan gao deng fa yuan	5700
 臺灣高等法院	tai wan gao deng fa yuan	100
-台灣工業	tai wan gong ye	1200
 台灣關係法	tai wan guan xi fa	3600
-台灣光復	tai wan guang fu	2700
-台灣光復節	tai wan guang fu jie	100
 台灣鮭	tai wan gui	44700
-台灣海峽	tai wan hai xia	17400
 台灣海洋	tai wan hai yang	2400
 台灣航業	tai wan hang ye	100
 台灣航業公司	tai wan hang ye gong si	100
-台灣黑熊	tai wan hei xiong	4500
-台灣話	tai wan hua	10800
 台灣貨	tai wan huo	300
-台灣籍	tai wan ji	2100
 台灣基進黨	tai wan ji jin dang	100
-台灣藍鵲	tai wan lan que	100
 台灣立報	tai wan li bao	1800
-台灣歷史	tai wan li shi	14400
-台灣鋁業	tai wan lv ye	100
 台灣獼猴	tai wan mi hou	4200
-台灣啤酒	tai wan pi jiu	2100
 臺灣企銀	tai wan qi yin	100
 台灣錢淹腳目	tai wan qian yan jiao mu	100
 台灣區	tai wan qu	26700
@@ -20297,7 +20201,6 @@ columns: [text, code, weight]
 台灣省政府	tai wan sheng zheng fu	7500
 台灣省主席	tai wan sheng zhu xi	900
 臺灣省主席	tai wan sheng zhu xi	100
-台灣史	tai wan shi	28500
 台灣時報	tai wan shi bao	1200
 台灣師範	tai wan shi fan	9300
 台灣師範大學	tai wan shi fan da xue	9300
@@ -20309,13 +20212,9 @@ columns: [text, code, weight]
 台灣新生報	tai wan xin sheng bao	7500
 台灣新聞報	tai wan xin wen bao	300
 台灣學術網路	tai wan xue shu wang lu	2400
-台灣藝術	tai wan yi shu	14100
-台灣銀行	tai wan yin hang	18300
-台灣玉	tai wan yu	3600
 台灣之恥	tai wan zhi chi	900
 臺灣中小企業銀行	tai wan zhong xiao qi ye yin hang	100
 台灣鱒	tai wan zun	900
-台維斯杯	tai wei si bei	100
 台文館	tai wen guan	600
 泰武	tai wu	900
 臺西	tai xi	100
@@ -20336,17 +20235,13 @@ columns: [text, code, weight]
 太陽升	tai yang sheng	900
 台藝	tai yi	900
 台藝大	tai yi da	600
-台一線	tai yi xian	3600
-台銀	tai yin	15300
 台銀信託部	tai yin xin tuo bu	100
 台銀信用部	tai yin xin yong bu	100
-台語	tai yu	104100
 泰源國小	tai yuan guo xiao	100
 泰源國中	tai yuan guo zhong	100
 太原五百完人	tai yuan wu bai wan ren	100
 台照	tai zhao	600
 台製	tai zhi	2700
-台製品	tai zhi pin	100
 太腫	tai zhong	100
 臺中	tai zhong	100
 台中地方法院	tai zhong di fang fa yuan	100
@@ -20358,8 +20253,6 @@ columns: [text, code, weight]
 台中縣人	tai zhong xian ren	300
 台中縣廳	tai zhong xian ting	300
 台中州	tai zhong zhou	2100
-台裝貨	tai zhuang huo	100
-台資	tai zi	3900
 檯子	tai zi	1200
 台綜院	tai zong yuan	3900
 泰族	tai zu	100
@@ -20790,11 +20683,8 @@ columns: [text, code, weight]
 齠年	tiao nian	100
 挑片	tiao pian	2100
 跳票率	tiao piao lv	300
-調頻電台	tiao pin dian tai	100
-調頻台	tiao pin tai	100
 挑情	tiao qing	100
 調人	tiao ren	1800
-跳傘台	tiao san tai	100
 調時差	tiao shi cha	600
 調適過來	tiao shi guo lai	300
 挑手	tiao shou	100
@@ -21526,7 +21416,6 @@ columns: [text, code, weight]
 王鏡銘	wang jing ming	1200
 王考	wang kao	300
 王令麟	wang ling lin	3300
-望樓台	wang lou tai	100
 網路筆友	wang lu bi you	300
 網路博覽會	wang lu bo lan hui	1800
 網路費	wang lu fei	600
@@ -21948,7 +21837,6 @@ columns: [text, code, weight]
 沃瘠	wo ji	100
 我姊	wo jie	3900
 我君	wo jun	100
-窩闊台	wo kuo tai	3300
 我量	wo liang	600
 我溜	wo liu	100
 渦輪發動	wo lun fa dong	100
@@ -22222,8 +22110,6 @@ columns: [text, code, weight]
 無線電對講機	wu xian dian dui jiang ji	100
 無線電發射機	wu xian dian fa she ji	100
 無線電波	wu xian dian po	1300
-無線電視台	wu xian dian shi tai	2400
-無線電台	wu xian dian tai	2100
 無線鼠	wu xian shu	100
 五巷	wu xiang	2400
 五箱	wu xiang	100
@@ -22454,7 +22340,6 @@ columns: [text, code, weight]
 矽酸鈉	xi suan na	100
 昔歲	xi sui	100
 細索	xi suo	100
-戲台	xi tai	5400
 蜥蝪	xi tang	900
 西套	xi tao	100
 畦田	xi tian	10
@@ -22924,6 +22809,7 @@ columns: [text, code, weight]
 降官	xiang guan	100
 相關部會	xiang guan bu hui	10500
 相關系所	xiang guan xi suo	900
+相關休戚	xiang guan xiu qi	100
 向海	xiang hai	3300
 香盒	xiang he	100
 象笏	xiang hu	100
@@ -23458,7 +23344,6 @@ columns: [text, code, weight]
 新海大橋	xin hai da qiao	100
 辛亥路	xin hai lu	1500
 新海路	xin hai lu	300
-信號台	xin hao tai	100
 心何以堪	xin he yi kan	300
 新湖漁港	xin hu yu gang	100
 新化	xin hua	11400
@@ -23557,7 +23442,6 @@ columns: [text, code, weight]
 新聞處長	xin wen chu zhang	2100
 新聞局長	xin wen ju zhang	10800
 新聞評議會	xin wen ping yi hui	900
-新聞台	xin wen tai	9300
 新聞綜藝化	xin wen zong yi hua	100
 新烏	xin wu	100
 心無二想	xin wu er xiang	100
@@ -24194,7 +24078,6 @@ columns: [text, code, weight]
 煙粉	yan fen	100
 胭粉	yan fen	100
 鹽粉	yan fen	100
-岩縫中	yan feng zhong	1800
 艷福	yan fu	300
 鹽賦	yan fu	100
 艷福不淺	yan fu bu qian	100
@@ -24233,7 +24116,6 @@ columns: [text, code, weight]
 眼見為憑	yan jian wei ping	900
 言簡意該	yan jian yi gai	100
 言簡意足	yan jian yi zu	100
-演講台	yan jiang tai	600
 燕餃	yan jiao	100
 延接	yan jie	100
 嚴謹的	yan jin de	11700
@@ -24323,9 +24205,6 @@ columns: [text, code, weight]
 煙絲	yan si	600
 岩松鼠	yan song shu	300
 鹽酥	yan su	300
-煙台	yan tai	1200
-硯台	yan tai	900
-煙台市	yan tai shi	100
 研替	yan ti	2700
 言聽計行	yan ting ji xing	100
 煙頭	yan tou	3300
@@ -24477,7 +24356,6 @@ columns: [text, code, weight]
 楊淑君	yang shu jun	3900
 洋水	yang shui	3000
 楊順清	yang shun qing	3900
-陽台	yang tai	31800
 楊桃乾	yang tao gan	100
 楊天發	yang tian fa	300
 洋投	yang tou	2700
@@ -24571,7 +24449,6 @@ columns: [text, code, weight]
 鑰匙兒童	yao shi er tong	300
 么壽	yao shou	100
 腰痠背痛	yao suan bei tong	600
-瑤台	yao tai	600
 藥糖	yao tang	300
 藥頭	yao tou	100
 搖頭店	yao tou dian	300
@@ -24915,6 +24792,7 @@ columns: [text, code, weight]
 倚賴成性	yi lai cheng xing	100
 宜蘭	yi lan	194100
 宜蘭地方法院	yi lan di fang fa yuan	100
+一覽了然	yi lan liao ran	100
 宜蘭平原	yi lan ping yuan	600
 宜蘭市政府	yi lan shi zheng fu	100
 宜蘭縣籍	yi lan xian ji	300
@@ -25426,7 +25304,6 @@ columns: [text, code, weight]
 湮遠	yin yuan	100
 陰月	yin yue	100
 音樂會裡	yin yue hui li	300
-音樂台	yin yue tai	3600
 隱躍紙上	yin yue zhi shang	100
 引賊入家	yin zei ru jia	100
 飲鴆救渴	yin zhen jiu ke	100
@@ -26227,7 +26104,6 @@ columns: [text, code, weight]
 圓仔湯	yuan zi tang	1500
 圜鑿方枘	yuan zuo fang rui	100
 圓鑿方枘	yuan zuo fang rui	10
-閱兵台	yue bing tai	100
 約成	yue cheng	5700
 越成	yue cheng	1500
 越狙代庖	yue chu dai pao	100
@@ -26309,7 +26185,6 @@ columns: [text, code, weight]
 運輸省	yun shu sheng	300
 運輸營	yun shu ying	600
 勻速圓周	yun su yuan zhou	100
-雲台山	yun tai shan	1200
 勻攤	yun tan	100
 運體	yun ti	600
 運下	yun xia	1200
@@ -26625,7 +26500,6 @@ columns: [text, code, weight]
 翟山坑道	zhai shan keng dao	300
 齋舍	zhai she	100
 摘食	zhai shi	900
-債台高築	zhai tai gao zhu	900
 齋壇	zhai tan	100
 齋藤	zhai teng	4800
 齋藤隆	zhai teng long	1500
@@ -27118,7 +26992,6 @@ columns: [text, code, weight]
 偵蒐艇	zhen sou ting	300
 真衰	zhen sui	10
 震天價響	zhen tian jia xiang	500
-偵聽台	zhen ting tai	100
 陣頭	zhen tou	18600
 珍味露	zhen wei lu	300
 偵問	zhen wen	100
@@ -27743,7 +27616,6 @@ columns: [text, code, weight]
 中和中學站	zhong he zhong xue zhan	300
 中橫公路	zhong heng gong lu	1500
 種戶	zhong hu	100
-中華電視台	zhong hua dian shi tai	300
 中華工程公司	zhong hua gong cheng gong si	900
 中華民國頌	zhong hua min guo song	600
 中華三路	zhong hua san lu	600
@@ -27829,16 +27701,10 @@ columns: [text, code, weight]
 重勢派	zhong shi pai	300
 重術派	zhong shu pai	300
 眾所週知	zhong suo zhou zhi	2100
-中台禪寺	zhong tai chan si	900
 中台科大	zhong tai ke da	100
 中台山	zhong tai shan	300
-中台灣	zhong tai wan	6300
-中台灣地區	zhong tai wan di qu	300
-中台醫專	zhong tai yi zhuan	100
 眾體	zhong ti	1200
-中天新聞台	zhong tian xin wen tai	1200
 中天娛樂台	zhong tian yu le tai	100
-中天綜合台	zhong tian zong he tai	300
 中途島之役	zhong tu dao zhi yi	100
 中外雜誌	zhong wai za zhi	100
 重望碩德	zhong wang shuo de	100
@@ -28141,7 +28007,6 @@ columns: [text, code, weight]
 煮四碗飯	zhu si wan fan	600
 竹筍炒肉絲	zhu sun chao rou si	100
 竹筍排骨湯	zhu sun pai gu tang	100
-燭台	zhu tai	2400
 駐台辦事處	zhu tai ban shi chu	300
 駐台代表處	zhu tai dai biao chu	900
 駐台機構	zhu tai ji gou	300
@@ -28208,7 +28073,6 @@ columns: [text, code, weight]
 抓漏	zhua lou	900
 抓耙仔	zhua pa zai	300
 抓食	zhua shi	300
-抓岩機	zhua yan ji	100
 專案式	zhuan an shi	600
 專拜	zhuan bai	100
 專擺	zhuan bai	100
@@ -28299,7 +28163,6 @@ columns: [text, code, weight]
 裝書	zhuang shu	2700
 裝輸	zhuang shu	300
 莊淑旂	zhuang shu qi	15300
-妝台	zhuang tai	2400
 莊庭瑞	zhuang ting rui	15300
 裝痛	zhuang tong	100
 裝為	zhuang wei	3600
@@ -28608,7 +28471,6 @@ columns: [text, code, weight]
 奏了	zou le	100
 走路到	zou lu dao	1500
 走路工	zou lu gong	600
-走霉運	zou mei yun	100
 走遍	zou pian	4200
 走遍天下	zou pian tian xia	700
 走平	zou ping	1200
@@ -28670,7 +28532,6 @@ columns: [text, code, weight]
 鑽成	zuan cheng	100
 纂兒	zuan er	100
 鑽空	zuan kong	100
-鑽台	zuan tai	100
 鑽穴	zuan xue	100
 罪不容恕	zui bu rong shu	100
 罪不容宥	zui bu rong you	100

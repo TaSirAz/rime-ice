@@ -1,6 +1,7 @@
 -- 記住一簡對多繁時實際選用的字形
 -- Rime 的用戶詞典只記錄轉換前的「发」，不知道選的是「發」還是「髮」，
 -- 因此第二個以後的字形永遠學不會。本濾鏡在上屏時記下字形，下次排到同組最前。
+-- 逐字選出「很」「讚」時也會記下整個詞，之後直接提供「很讚」而不是「很贊」。
 -- 須放在 simplifier@traditionalize 之後；記錄存於用戶資料夾的 tw_form_memory.txt。
 
 local M = {}
@@ -26,15 +27,18 @@ local function load_memory()
     file:close()
 end
 
-local function remember(source, form)
-    if not default[source] or (preferred[source] or default[source]) == form then
-        return
-    end
+local function save(source, form)
     preferred[source] = form
     local file = io.open(path, "a")
     if file then
         file:write(source, "\t", form, "\n")
         file:close()
+    end
+end
+
+local function remember(source, form)
+    if default[source] and (preferred[source] or default[source]) ~= form then
+        save(source, form)
     end
 end
 
@@ -56,14 +60,28 @@ function M.init(env)
     if not preferred then
         load_memory()
     end
+    env.shown = {} -- 本次輸入中，原文 -> 轉換表給的寫法
     env.commit_connection = env.engine.context.commit_notifier:connect(function(context)
+        local shown = env.shown
+        env.shown = {}
+        local sources, forms, count, changed = "", "", 0, false
         for _, segment in ipairs(context.composition:toSegmentation():get_segments()) do
             local cand = segment:get_selected_candidate()
             if cand then
                 local source = cand:get_genuine().text
-                if is_form(source, cand.text) then
-                    remember(source, cand.text)
+                if not is_form(source, cand.text) then
+                    return
                 end
+                remember(source, cand.text)
+                changed = changed or (default[source] ~= nil and default[source] ~= cand.text)
+                sources, forms, count = sources .. source, forms .. cand.text, count + 1
+            end
+        end
+        -- 分段選出的詞：含非預設字形，或與整個詞的預設、先前記住的寫法不同
+        changed = changed or (shown[sources] ~= nil and shown[sources] ~= forms)
+        if count > 1 and utf8.len(sources) <= 10 and preferred[sources] ~= forms then
+            if changed or preferred[sources] then
+                save(sources, forms)
             end
         end
     end)
@@ -73,7 +91,13 @@ function M.func(input, env)
     local held, held_source = {}, nil
     local last_source, last_form
 
-    local function flush()
+    local function flush(found)
+        local first = held[1]
+        if first and not found and utf8.len(held_source) > 1 then
+            -- 轉換表沒有這個寫法，由記憶補上
+            default[held_source] = default[held_source] or first.text
+            yield(ShadowCandidate(first, first.type, preferred[held_source], first.comment))
+        end
         for _, cand in ipairs(held) do
             yield(cand)
         end
@@ -91,6 +115,7 @@ function M.func(input, env)
                 default[source] = default[source] or last_form
             elseif source ~= last_source then
                 last_source, last_form = source, text
+                env.shown[source] = env.shown[source] or text
             end
         end
 
@@ -98,7 +123,7 @@ function M.func(input, env)
         if held_source then
             if text == want then
                 yield(cand)
-                flush()
+                flush(true)
             else
                 held[#held + 1] = cand
             end

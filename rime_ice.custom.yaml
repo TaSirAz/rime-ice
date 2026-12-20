@@ -33,6 +33,10 @@ patch:
       states: [ 正常, 單字 ]
       abbrev: [ 詞, 單 ]
 
+  # Learn which form was chosen when one entry has several (發/髮, 乾/幹, 隻/只).
+  # Inserted right after simplifier@traditionalize.
+  "engine/filters/@before 9": lua_filter@*tw_form_memory
+
   # Full-width punctuation, committed directly. (Rime reads half_shape whenever
   # full_shape is off.) Space is not listed, so it stays half-width.
   "punctuator/half_shape":

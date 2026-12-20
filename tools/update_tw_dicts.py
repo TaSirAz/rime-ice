@@ -215,7 +215,9 @@ def main():
     write(ROOT / "opencc/tw_st_characters.txt", rows(st_chars))
     write(ROOT / "opencc/tw_st_phrases.txt", rows(st_phrases))
     write(ROOT / "opencc/tw_variants.txt", rows(variants))
-    write(ROOT / "opencc/tw_keep.txt", rows({w: [w] for w in keep}))
+    write(ROOT / "opencc/tw_keep.txt", rows(
+        # 臺 stays selectable after 台.
+        {w: [w, plain(w)] if w.replace("台", "臺") == plain(w) else [w] for w in keep}))
 
     def text_dict(name):
         return {"type": "text", "file": f"tw_{name}.txt"}

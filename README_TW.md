@@ -81,6 +81,12 @@ rare names and other polyphonic terms may need additional overrides.
 and half-width punctuation. Letters, digits and spaces always stay half-width,
 because Rime's own `full_shape` option is never enabled or restored.
 
+## Learning the chosen form
+
+Rime's user dictionary only stores the entry before conversion (发), so it cannot
+learn that 髮 was chosen instead of 發. `lua/tw_form_memory.lua` remembers the form
+in `tw_form_memory.txt` in the Rime user folder; delete that file to reset it.
+
 ## Characters, words and readings from McBopomofo
 
 - `cn_dicts/tw_chars.dict.yaml`: Big5 characters and Taiwan readings missing from 8105.

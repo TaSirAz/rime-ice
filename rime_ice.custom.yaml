@@ -13,5 +13,56 @@ patch:
   # Do NOT do phrase conversion such as 鼠標 -> 滑鼠.
   "traditionalize/opencc_config": s2tw.json
 
-  # Traditional Chinese on by default.
-  "switches/@2/reset": 1
+  # Same switches as upstream, without full_shape: it also widens letters and
+  # digits. ascii_punct now acts as the full/half-width punctuation switch.
+  # Traditional Chinese is on by default.
+  switches:
+    - name: ascii_mode
+      states: [ 中, Ａ ]
+    - name: ascii_punct
+      states: [ 全形標點, 半形標點 ]
+    - name: traditionalization
+      states: [ 简, 繁 ]
+      reset: 1
+    - name: emoji
+      states: [ 💀, 😄 ]
+      reset: 1
+    - name: search_single_char
+      states: [ 正常, 單字 ]
+      abbrev: [ 詞, 單 ]
+
+  # Full-width punctuation, committed directly. (Rime reads half_shape whenever
+  # full_shape is off.) Space is not listed, so it stays half-width.
+  "punctuator/half_shape":
+    ',' : '，'
+    '.' : '。'
+    '<' : '《'
+    '>' : '》'
+    '/' : '／'
+    '?' : '？'
+    ';' : '；'
+    ':' : '：'
+    '''' : { pair: [ '‘', '’' ] }
+    '"' : { pair: [ '“', '”' ] }
+    '\' : '、'
+    '|' : '｜'
+    '`' : '·'
+    '~' : '～'
+    '!' : '！'
+    '@' : '＠'
+    '#' : '＃'
+    '%' : '％'
+    '$' : '＄'
+    '^' : '……'
+    '&' : '＆'
+    '*' : '＊'
+    '(' : '（'
+    ')' : '）'
+    '-' : '－'
+    '_' : '——'
+    '+' : '＋'
+    '=' : '＝'
+    '[' : '「'
+    ']' : '」'
+    '{' : '『'
+    '}' : '』'
